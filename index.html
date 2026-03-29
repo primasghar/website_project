@@ -3,33 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-    <div>Site Logo</div>
-    <nav>
-        <ul>
-            <li>Home</li>
-            <li>Products</li>
-            <li>Contacts</li>
-        </ul>
-    </nav>
-</header>
-<main>
-    <section>
-        <h1>Company X</h1>
-        <img src="" alt=""/>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At autem blanditiis dolor ducimus explicabo hic
-            illum in, itaque iusto libero minima minus perferendis quisquam rem sapiente soluta suscipit tempora
-            totam.</p>
-    </section>
-    <section>
+<div class="wrapper">
+ <div class="container">
+    <header class="header">
+        <div class="logo">LOGO</div>
+        <nav class="top_nav">
+            <ul class="nav-list">
+                <li class="list-item"><a href="#home">Home</a></li>
+                <li class="list-item"><a href="#products">Products</a></li>
+                <li class="list-item"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="main">
+        <section id="home" class="page">
+            <h1 class="shop_name">Camera Hub</h1>
+            <img class="img_1" src="images/jakob-owens-H6a1mbbXFis-unsplash.jpg" alt="camera picture" height="800px"/>
+            <p class="para">From beginners to professionals, find your style with range of compact cameras, DSLRs and
+                mirrorless cameras</p>
+        </section>
 
-    </section>
-    <section>
+        <section id=products class="page">
+            <img class="img_2" src="images/patrick-fore-Xy4vkZLE8b8-unsplash.jpg" alt="camera picture" height="800px">
+            <p class="para">Our cameras use the latest technology and produce images of quality that are suitable for
+                both beginners and professionals.
+                Innovation features and new solutions ensure that users always get the results they want, while a range
+                of customisable options
+                gives users control over their images. Discover our cameras.</p>
+            <div class="images_div">
+                <ul class="images_list">
+                    <li class="image_item">
+                        <h2>Product 1</h2>
+                        <img src="images/grey1.jpg" alt="" width="300px">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur eligendi fugiat id illo
+                            impedit magnam non porro possimus quo reprehenderit!</p>
+                    </li>
+                    <li class="image_item">
+                        <h2>Product 2</h2>
+                        <img src="images/grey2.jpg" alt="" width="300px">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur eligendi fugiat id illo
+                            impedit magnam non porro possimus quo reprehenderit!</p>
+                    </li>
+                    <li class="image_item">
+                        <h2>Product 3</h2>
+                        <img src="images/grey3.jpg" alt="" width="300px">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur eligendi fugiat id illo
+                            impedit magnam non porro possimus quo reprehenderit!</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-    </section>
 
-</main>
+        <section id="contact" class="page">
+            <h2 class="contact_heading">
+                Contact us
+            </h2>
+            <div class="contact_us">
+                <ul class="address_list">
+                    <li>Visit us at:</li>
+                    <li>Camera Hub</li>
+                    <li>Tyynenmerenkatu 11</li>
+                    <li>00220 Helsinki</li>
+                    <li> Finland</li>
+                    <li>Email: info@camerahub.com</li>
+                    <li>Phone: +358 (0) 401231233</li>
+                </ul>
+                <img src="images/map.png" alt="shop map" height="340px" ></div>
+
+        </section>
+
+    </main>
+
+</div>   
+</div>
+
+
 </body>
 </html>

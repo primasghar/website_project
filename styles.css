@@ -1,0 +1,147 @@
+/*primary 	#bfbfbf*/
+/*secondary white
+/*accent #737373*/
+
+/*60 (bg/base),30(components/headers),10 rule (call to action/links)*/
+
+
+body {
+    background-color: #f2f2f2;
+    padding: 0;
+}
+
+.wrapper {
+    width: 90rem;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.container {
+    position: relative;
+}
+
+.header {
+    margin: auto;
+    position: fixed;
+    width: 90rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    background-color: white;
+}
+
+.logo {
+    width: 16rem;
+    text-align: center;
+}
+
+.top_nav {
+     width: 24rem;
+}
+
+.main {
+    width: 90rem;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.list-item {
+    padding: 0.5rem;
+    border: 0.6rem;
+    text-align: center;
+    margin-left: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.list-item:hover {
+    background-color: #bfbfbf;
+    cursor: pointer;
+}
+
+.page {
+    background-color: #bfbfbf;
+    width: 90rem;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 6rem;
+}
+
+.shop_name {
+    margin-top: 10rem;
+    font-size: 2.625rem;
+}
+
+.img_1 .img_2 {
+    margin-top: 2rem;
+    max-width: 90rem;
+    max-height: 80%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px
+}
+
+.para {
+    margin: 1.25rem;
+    max-width: 74rem;
+}
+
+.images_div {
+    max-width: 90rem;
+}
+
+.images_list {
+    list-style-type: none;
+    padding: 0;
+    display: flex
+}
+
+.image_item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+    padding: 1rem;
+    width: 22rem;
+    height: 40rem;
+    background-color: black;
+    color: white;
+}
+
+#contact {
+    height: 40rem
+}
+
+.contact_heading {
+    align-self: flex-start;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    margin-left: 8rem;
+
+}
+
+.contact_us {
+    display: flex;
+}
+
+.address_list {
+    list-style-type: none;
+    padding: 0;
+    margin-right: 6rem;
+}
+
